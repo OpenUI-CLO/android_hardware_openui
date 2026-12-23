@@ -1,0 +1,26 @@
+aidl_interface {
+    name: "vendor.openui.fod",
+    vendor_available: true,
+    owner: "openui",
+    srcs: ["vendor/openui/fod/*.aidl"],
+    stability: "vintf",
+    frozen: true,
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: true,
+            sdk_version: "module_current",
+        },
+        ndk: {
+            enabled: true,
+        },
+    },
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
