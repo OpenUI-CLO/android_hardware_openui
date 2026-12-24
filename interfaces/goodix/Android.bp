@@ -1,0 +1,5 @@
+// Package root of the Goodix fingerprint daemon interface that libgf_hal.so links against.
+// No current.txt: the original .hal is not public, so its hash cannot be reproduced.
+hidl_package_root {
+    name: "vendor.goodix.hardware",
+}
